@@ -1,0 +1,5 @@
+Sử dụng hybird svd và distlbert, Cần tải model: để vào đường dẫn \outputs\models
+- svd_model.pkl
+- sentiment_distilbert_best.pt
+- user_encoder.pkl
+- item_encoder.pkl

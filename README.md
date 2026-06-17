@@ -109,4 +109,4 @@ Toàn bộ quy trình từ tiền xử lý dữ liệu đến huấn luyện mô
 
 ---
 
-*Thực hiện bởi: **[Nguyễn Min Sáng/07]***
+*Thực hiện bởi: **[Nguyễn Minh Sáng/07]***
